@@ -24,13 +24,17 @@ function handleUpgrade(request, socket, head) {
   }
 
   if (urlsplit[1] == "connect") {
+    var decoded = urlsplit[2];
+    try{
+      decoded = decodeURIComponent(urlsplit[2]);
+    }catch(e){}
     UDPNetgame.handleConnection(
       {
         request,
         socket,
         head,
       },
-      urlsplit[2]
+      decoded
     );
     return;
   }

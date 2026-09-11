@@ -19,6 +19,10 @@ class UDPNetgame {
     //Returns like: 1.2.3.4:5029
     var ip = util.getIP(request);
 
+    if (ip.includes(':') && !ip.startsWith('[')) {
+      ip = `[${ip}]`;
+    }
+
     var url = null;
     var port = 5029; //Start from 5029
     var found = false;

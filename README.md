@@ -4,6 +4,11 @@
 
 This server helps SRB2web connect to other players' netgames and host web games. It uses IP addresses to manage connections in memory.
 
+> [!NOTE]
+> SRB2 Kart web and SRB2 web only support basic IPv6 functionality,
+> you should probably enable Pseudo IPv4 in the Cloudflare Network settings.
+> In-game ban systems may not work correctly with IPv6.
+
 ---
 
 ## Configuration
